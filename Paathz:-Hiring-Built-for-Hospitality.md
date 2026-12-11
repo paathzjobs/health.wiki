@@ -1,0 +1,5 @@
+<p><strong><a href="https://paathz.com/">Paathz</a></strong> is a hiring platform built only for the hospitality industry. It connects hotels, restaurants and F&amp;B groups with the people who keep them running, from front-of-house staff and chefs to managers.</p>
+<p>For job seekers, Paathz is free. AI matching suggests roles that fit your skills, and you apply with a single slide. A fit score shows how well you match each role, and you can track every application in one place.</p>
+<p>For employers, a matching engine ranks applicants, so less time goes into sorting CVs. The platform also includes a simple applicant tracker, workforce analytics and hiring tools for groups with more than one property. Video introductions let you get a feel for a candidate before the interview, and the final hiring decision always stays with you.</p>
+<p><strong>More than 50,000 hospitality professionals have already joined Paathz.</strong></p>
+<p><strong>📩 info@paathz.com | 🌐 <a href="http://paathz.com">paathz.com</a></strong></p>
